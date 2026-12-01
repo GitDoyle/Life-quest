@@ -1,5 +1,7 @@
 # Life Quest (PWA starter)
 
+here is a change
+
 This is a phone-friendly Progressive Web App. It uses a Monday–Sunday week and lets you select one of the 24 challenges, record daily attempts, earn 10 XP per attempt, and save a weekly reflection.
 
 ## Install on Android
